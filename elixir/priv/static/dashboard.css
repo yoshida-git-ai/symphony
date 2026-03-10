@@ -109,6 +109,25 @@ button.secondary:hover {
   color: var(--ink);
 }
 
+a:focus-visible,
+button:focus-visible,
+.subtle-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a,
+  button,
+  .subtle-button {
+    transition: none;
+  }
+
+  button:hover {
+    transform: none;
+  }
+}
+
 pre {
   margin: 0;
   white-space: pre-wrap;
